@@ -1,0 +1,9 @@
+- insert:
+    - id: session-lifeboat
+      name: dsh-session-lifeboat
+      config:
+        autoHandoff: true
+        autoHandoffRatio: 0.65
+        autoHandoffOnCompaction: true
+        autoArchiveSource: true
+        maxMemoryChars: 24000

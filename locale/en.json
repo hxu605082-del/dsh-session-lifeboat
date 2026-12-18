@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session lifeboat",
+    "description": "Audit a workspace, move clearly regenerable clutter into a recoverable quarantine, archive redundant sessions, relay old sessions into registered category workspaces with one click, and hand a near-full context to a fresh session with a memory pack visibly watermarked for personal, non-commercial use. Adds the session-lifeboat skill and lifeboat_* tools; automatic handoff runs at turn end after the context reaches the configured high-water mark or compacts."
+  }
+}
